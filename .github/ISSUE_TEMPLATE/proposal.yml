@@ -1,6 +1,6 @@
 name: Propose a change or a new standard
 description: Change a rule, or add a standard for something every Raaqim project shares
-labels: ["✨ enhancement"]
+labels: ["enhancement"]
 body:
   - type: textarea
     id: problem

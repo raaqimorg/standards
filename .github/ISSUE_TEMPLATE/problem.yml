@@ -1,6 +1,6 @@
 name: A rule is wrong or unclear
 description: A rule, the template, or the check is wrong, unclear, or out of step with the others
-labels: ["🐛 bug"]
+labels: ["bug"]
 body:
   - type: markdown
     attributes:
