@@ -45,6 +45,7 @@ Every header is these three blocks, in this form:
 
 - Every project has an English name and an Arabic name, and both taglines.
 - The English line is a sentence fragment in sentence case, with no period.
+- The repository's GitHub description is a shorter form of the English line: a noun phrase that says what the project is, in sentence case, with no period, in 35 characters or fewer. It names a tool only when the project is built around that tool. For example: "Prayer times from coordinates", "Guided yt-dlp downloader". The check does not read it, because it is not in the repository.
 - These two badges, in this order, and no others.
 - No banner image, table of contents, button, or Markdown `#` heading.
 
