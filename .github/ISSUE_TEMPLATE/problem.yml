@@ -1,0 +1,23 @@
+name: A rule is wrong or unclear
+description: A rule, the template, or the check is wrong, unclear, or out of step with the others
+labels: ["🐛 bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For a security vulnerability, see [SECURITY.md](https://github.com/raaqimorg/standards/blob/main/.github/SECURITY.md).
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The file, and the rule or line.
+      placeholder: "readme/standard.md, 16. Closing hadith"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong
+      description: What the rule says or does, and what it should say or do instead.
+    validations:
+      required: true

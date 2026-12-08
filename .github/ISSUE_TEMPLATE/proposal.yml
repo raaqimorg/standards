@@ -1,0 +1,18 @@
+name: Propose a change or a new standard
+description: Change a rule, or add a standard for something every Raaqim project shares
+labels: ["✨ enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What differs between projects today, or what goes wrong without the rule. Name the projects.
+    validations:
+      required: true
+  - type: textarea
+    id: rule
+    attributes:
+      label: The rule
+      description: The rule you propose, as it would read in the standard.
+    validations:
+      required: true
